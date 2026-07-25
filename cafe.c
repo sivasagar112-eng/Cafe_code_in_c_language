@@ -51,10 +51,8 @@ int main()
             {
                 printf("\n\tInvalid item number!\n");
             }
-
             break;
         }
-
         case 2:
         {
             if (cartCount == 0)
@@ -98,10 +96,8 @@ int main()
                     }
                 }
             }
-
             break;
         }
-
         case 3:
         {
             int removeIndex;
@@ -134,10 +130,8 @@ int main()
                     printf("\n\tInvalid cart item number!\n");
                 }
             }
-
             break;
         }
-
         case 4:
         {
             total = 0;
@@ -173,7 +167,6 @@ int main()
                         break;
                     }
                 }
-
                 printf("\n\t----- BILL -----\n");
                 printf("\tTotal Amount = ₹%d\n", total);
                 printf("\tThank you for visiting our cafe!\n");
@@ -183,7 +176,6 @@ int main()
 
             break;
         }
-
         case 5:
             printf("\n\tExiting program...\n");
             return 0;
@@ -192,6 +184,5 @@ int main()
             printf("\n\tInvalid choice! Please try again.\n");
         }
     }
-
     return 0;
 }
